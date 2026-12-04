@@ -3,6 +3,7 @@
 #include <ctime>
 #include <cstdlib>
 #include <cstring>
+#include <fstream>
 
 #define TAMANHO_PALAVRA 6 // 5 letras + \0
 #define TENTATIVAS_MAX 6 // de acordo com o termo normal kkk são 6 tentativas e aumenta em 1 com o aumento de palavras | dueto são 7...
