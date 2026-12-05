@@ -1,5 +1,6 @@
 #include <iostream>
 #include "sorteiaPalavra.hpp"
+#include "salvaHistorico.hpp"
 #include <ctime>
 #include <cstdlib>
 #include <cstring>
@@ -89,16 +90,20 @@ int main()
 
     char palavraDigitada[TAMANHO_PALAVRA];
     char resultado[TAMANHO_PALAVRA];
-    
-    for (int tentativas = 0; tentativas < TENTATIVAS_MAX; tentativas++){
+    int tentativas = 0;
+    bool vitoria = false;
+    while (tentativas < TENTATIVAS_MAX){
         cout << resultado << endl;
         preenchePalavra(palavraDigitada, TAMANHO_PALAVRA);
         int letrasPosCerta = verificaIgualdade(palavra, palavraDigitada, resultado, TAMANHO_PALAVRA);
         cout << resultado << endl;
+        tentativas++;
         if (letrasPosCerta == TAMANHO_PALAVRA - 1) {
             cout << "venceu";
+            vitoria = true;
             break;
         }
     }
+    salvaHistorico(tentativas, vitoria);
     return 0;
 }
