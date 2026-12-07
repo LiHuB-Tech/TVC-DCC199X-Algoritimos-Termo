@@ -1,0 +1,7 @@
+O jogador venceu com 2
+O jogador perdeu com 7
+O jogador perdeu com 7
+O jogador perdeu com 9
+O jogador perdeu com 6
+O jogador perdeu com 7
+O jogador perdeu com 9
